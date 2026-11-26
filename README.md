@@ -15,8 +15,7 @@
 ---
 
 ### 🧑‍💻 À propos de moi
-Passionné par la **cybersécurité** et la **gestion des risques**, j'allie des compétences en support technique, déploiement logiciel et rédaction documentaire. Rigoureux et autonome, je m'engage à sécuriser vos actifs numériques avec une confidentialité absolue.
-
+**Hardening, audit et automatisation cyber.** J'explore les failles pour mieux verrouiller les infrastructures **Linux**, **Windows** et **Active Directory**, un script à la fois.
 ---
 
 ### 🛠️ Compétences & Stack Technique
