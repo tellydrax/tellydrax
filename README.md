@@ -42,6 +42,8 @@ Passionné par la **cybersécurité** et la **gestion des risques**, j'allie des
 
 ---
 
-### 📫 Contact
-* **📱 Téléphone :** 06.27.09.91.59
-* **📧 Email :** waribokopraise2005@gmail.com
+## 📫 Contact
+
+* 🔗 **LinkedIn :** [Praise Wariboko](https://www.linkedin.com/in/praise-wariboko-392275330/)
+* 🌐 **Portfolio :** [tellydrax.github.io](https://tellydrax.github.io)
+* 📍 **Localisation :** Île-de-France
